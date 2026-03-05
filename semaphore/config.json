@@ -1,0 +1,9 @@
+{
+  "dialect": "postgres",
+  "host": "postgres",
+  "port": "5432",
+  "database": "semaphore",
+  "username": "semaphore",
+  "password": "StrongSecurePassword123!",
+  "ssl": false
+}
